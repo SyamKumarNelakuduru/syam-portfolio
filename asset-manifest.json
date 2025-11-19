@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/syam-portfolio/static/css/main.dde5de7b.css",
+    "main.js": "/syam-portfolio/static/js/main.f5b52269.js",
+    "static/js/453.763056e5.chunk.js": "/syam-portfolio/static/js/453.763056e5.chunk.js",
+    "index.html": "/syam-portfolio/index.html",
+    "main.dde5de7b.css.map": "/syam-portfolio/static/css/main.dde5de7b.css.map",
+    "main.f5b52269.js.map": "/syam-portfolio/static/js/main.f5b52269.js.map",
+    "453.763056e5.chunk.js.map": "/syam-portfolio/static/js/453.763056e5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dde5de7b.css",
+    "static/js/main.f5b52269.js"
+  ]
+}
